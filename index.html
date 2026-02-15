@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الاستثمار الديناميكية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">إستثمارك 🚀</div>
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#add-project">أضف مشروعك</a></li>
+            <li><a href="#investors">تصفح المشاريع</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1 class="fade-in">استثمر في المستقبل، أو ابنِ حلمك</h1>
+        <p>المنصة الأسرع لربط الطموح برأس المال.</p>
+        <a href="#add-project" class="btn-main">ابدأ الآن</a>
+    </header>
+
+    <section id="add-project" class="section">
+        <h2>نموذج إضافة مشروع</h2>
+        <form id="projectForm" class="glass-card">
+            <input type="text" id="pName" placeholder="اسم المشروع" required>
+            <textarea id="pDesc" placeholder="وصف مختصر للمشروع" required></textarea>
+            <input type="number" id="pFund" placeholder="التمويل المطلوب ($)" required>
+            <input type="tel" id="pPhone" placeholder="رقم الواتساب (مثال: 96650...)" required>
+            <button type="submit" class="btn-submit">نشر المشروع ✨</button>
+        </form>
+    </section>
+
+    <section id="investors" class="section">
+        <h2>فرص الاستثمار المتاحة</h2>
+        <div id="projectsContainer" class="projects-grid">
+            </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
